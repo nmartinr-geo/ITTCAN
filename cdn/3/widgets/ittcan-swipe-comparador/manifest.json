@@ -1,10 +1,10 @@
 {
   "name": "ittcan-swipe-comparador",
-  "label": "ITTCAN · Comparador de amenazas",
+  "label": "ITCCAN · Comparador de amenazas",
   "type": "widget",
   "version": "2.0.0",
   "exbVersion": "1.21.0",
-  "author": "ITTCAN",
+  "author": "ITCCAN",
   "description": "Comparador Swipe con barra arrastrable visible y panel de Contenido personalizable",
   "dependency": [
     "jimu-arcgis"

@@ -858,7 +858,7 @@
     "widget_17": {
       "uri": "widgets/ittcan-capas-histogramas/",
       "version": "1.4.0",
-      "label": "ITTCAN · Capas e histogramas",
+      "label": "ITCCAN · Capas e histogramas",
       "config": {
         "statisticsUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/ITTCAN_Estadisticas_Territoriales_20261018_091905/FeatureServer/0",
         "municipalitiesUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/MUNICIPIOS_/FeatureServer/0",
@@ -892,7 +892,7 @@
     "widget_18": {
       "uri": "widgets/ittcan-capas-histogramas/",
       "version": "1.4.0",
-      "label": "ITTCAN · Capas e histogramas 2",
+      "label": "ITCCAN · Capas e histogramas 2",
       "config": {
         "statisticsUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/ITTCAN_Estadisticas_Territoriales_20261018_091905/FeatureServer/0",
         "municipalitiesUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/MUNICIPIOS_/FeatureServer/0",
@@ -921,7 +921,7 @@
     "widget_19": {
       "uri": "widgets/ittcan-capas-histogramas/",
       "version": "1.4.0",
-      "label": "ITTCAN · Capas e histogramas 3",
+      "label": "ITCCAN · Capas e histogramas 3",
       "config": {
         "statisticsUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/ITTCAN_Estadisticas_Territoriales_20261018_091905/FeatureServer/0",
         "municipalitiesUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/MUNICIPIOS_/FeatureServer/0",
@@ -947,7 +947,7 @@
     "widget_20": {
       "uri": "widgets/ittcan-capas-histogramas/",
       "version": "1.4.0",
-      "label": "ITTCAN · Capas e histogramas 4",
+      "label": "ITCCAN · Capas e histogramas 4",
       "config": {
         "statisticsUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/ITTCAN_Estadisticas_Territoriales_20261018_091905/FeatureServer/0",
         "municipalitiesUrl": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/MUNICIPIOS_/FeatureServer/0",
@@ -1074,7 +1074,7 @@
     "widget_23": {
       "uri": "widgets/ittcan-swipe-comparador/",
       "version": "2.0.0",
-      "label": "ITTCAN · Comparador Swipe",
+      "label": "ITCCAN · Comparador Swipe",
       "config": {
         "title": "Comparación de escenarios",
         "initialDirection": "horizontal",
@@ -1171,7 +1171,7 @@
       "version": "1.21.0",
       "label": "Texto 4",
       "config": {
-        "text": "<p><strong style=\"font-size: 24px; font-family: Georgia; color: var(--sys-color-primary-text);\">ITTCAN  </strong><strong style=\"font-size: 20px; color: var(--sys-color-primary-text);\">· </strong> <strong style=\"font-size: 20px; font-family: Calibri; color: var(--sys-color-primary-text); background-color: transparent;\">Estimación de amenazas y análisis de la peligrosidad</strong></p>",
+        "text": "<p><strong style=\"font-size: 24px; font-family: Georgia; color: var(--sys-color-primary-text);\">ITCCAN  </strong><strong style=\"font-size: 20px; color: var(--sys-color-primary-text);\">· </strong> <strong style=\"font-size: 20px; font-family: Calibri; color: var(--sys-color-primary-text); background-color: transparent;\">Estimación de amenazas y análisis de la peligrosidad</strong></p>",
         "style": {
           "wrap": true
         }
@@ -1401,7 +1401,7 @@
     "isWebTier": false,
     "clientId": "",
     "express": false,
-    "title": "VISOR AMENAZAS ITTCAN",
+    "title": "VISOR AMENAZAS ITCCAN",
     "description": "",
     "type": "Web Experience",
     "thumbnail": null
@@ -1413,7 +1413,7 @@
     "dataSource_1": {
       "id": "dataSource_1",
       "type": "WEB_MAP",
-      "sourceLabel": "ITTCAN · Mapa de prueba estadística",
+      "sourceLabel": "ITCCAN · Mapa de prueba estadística",
       "itemId": "4a14a8729293475696dcfb2a1bb0944a",
       "portalUrl": "https://ULL-es.maps.arcgis.com",
       "childDataSourceJsons": {
@@ -1957,7 +1957,7 @@
       "layerId": "0",
       "url": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/ITTCAN_Estadisticas_Territoriales_20261018_091905/FeatureServer/0",
       "portalUrl": "https://www.arcgis.com/",
-      "sourceLabel": "ITTCAN · Estadísticas por municipio, isla y Canarias",
+      "sourceLabel": "ITCCAN · Estadísticas por municipio, isla y Canarias",
       "schema": {
         "idField": "ObjectId",
         "fields": {
@@ -2146,7 +2146,7 @@
       "layerId": "0",
       "url": "https://services3.arcgis.com/YzXIOcKGjnKkV9kD/arcgis/rest/services/ITTCAN_Resumen_Variantes_20261018_093348/FeatureServer/0",
       "portalUrl": "https://www.arcgis.com/",
-      "sourceLabel": "ITTCAN · Comparación de variantes por territorio",
+      "sourceLabel": "ITCCAN · Comparación de variantes por territorio",
       "schema": {
         "idField": "ObjectId",
         "fields": {

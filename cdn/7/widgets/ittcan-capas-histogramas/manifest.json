@@ -1,10 +1,10 @@
 {
   "name": "ittcan-capas-histogramas",
-  "label": "ITTCAN · Capas e histogramas",
+  "label": "ITCCAN · Capas e histogramas",
   "type": "widget",
   "version": "1.4.0",
   "exbVersion": "1.21.0",
-  "author": "ITTCAN",
+  "author": "ITCCAN",
   "description": "Selector territorial, filtro por amenaza, leyenda dinámica, zoom, subgrupos, opacidad y histogramas; fichas de procedencia y autoría por capa",
   "copyright": "",
   "license": "",
